@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agro-Vida Cazones | Miel de origen natural, cruda y sin filtrar</title>
+  <meta name="description" content="Miel de origen natural de Cazones de Herrera, Veracruz. Naranjo, Multiflor y Mangle en frasco hexagonal de 345 g. Cruda, sin filtrar y sin azúcares añadidos. Envíos a toda la República." />
+
+  <!-- Iconos y Open Graph -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="logo.jpeg" />
+  <meta property="og:image" content="logo.jpeg" />
+  <meta property="og:title" content="Agro-Vida Cazones | Miel de origen natural, cruda y sin filtrar" />
+  <meta property="og:description" content="Miel de origen natural de Cazones de Herrera, Veracruz. Naranjo, Multiflor y Mangle en frasco hexagonal de 345 g. Envíos a toda la República." />
+  <meta property="og:type" content="website" />
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "101d6f8wysi");
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            amberHoney: {
+              DEFAULT: '#D98A00',
+              light: '#F4A922',
+              soft: '#FDF3DE',
+              dark: '#B26F00',
+            },
+            sage: {
+              DEFAULT: '#4A6B4E',
+              dark: '#2F4833',
+              light: '#E9EFE9',
+              muted: '#6B8B6F',
+            },
+            cream: {
+              DEFAULT: '#FAF7F0',
+              card: '#FFFDF8',
+              border: '#E8E0CE',
+            },
+          },
+          fontFamily: {
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF7F0;
+      color: #2F4833;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    /* Gradientes de marca */
+    .honey-gradient {
+      background: linear-gradient(135deg, #D98A00 0%, #F4A922 100%);
+    }
+    .honey-gradient:hover {
+      background: linear-gradient(135deg, #B26F00 0%, #D98A00 100%);
+    }
+    .field-gradient {
+      background: linear-gradient(135deg, #2F4833 0%, #4A6B4E 100%);
+    }
+
+    /* Overlay degradado del Hero */
+    .hero-overlay {
+      background: linear-gradient(180deg, rgba(47, 72, 51, 0.90) 0%, rgba(47, 72, 51, 0.65) 55%, rgba(47, 72, 51, 0.42) 100%);
+    }
+    @media (min-width: 1024px) {
+      .hero-overlay {
+        background: linear-gradient(90deg, rgba(47, 72, 51, 0.88) 0%, rgba(47, 72, 51, 0.58) 52%, rgba(47, 72, 51, 0.25) 100%);
+      }
+    }
+
+    /* Scrollbar personalizado del chat */
+    .chat-scroll::-webkit-scrollbar {
+      width: 5px;
+    }
+    .chat-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .chat-scroll::-webkit-scrollbar-thumb {
+      background: #D5CCB8;
+      border-radius: 9999px;
+    }
+    .chat-scroll {
+      scrollbar-width: thin;
+      scrollbar-color: #D5CCB8 transparent;
+    }
+
+    /* Animación pulse-dot */
+    @keyframes pulseDot {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+      }
+      50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 6px rgba(34, 197, 94, 0);
+      }
+    }
+    .pulse-dot {
+      animation: pulseDot 2s infinite;
+    }
+
+    /* Sombra suave de tarjetas */
+    .soft-shadow {
+      box-shadow: 0 12px 32px -12px rgba(47, 72, 51, 0.12);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amberHoney-soft selection:text-sage-dark">
+
+  <!-- =====================================================
+       1. HEADER FIJO CON BACKDROP BLUR
+       ===================================================== -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-cream/85 backdrop-blur-md border-b border-cream-border/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <!-- Marca -->
+        <a href="#inicio" class="flex items-center gap-3 group" aria-label="Ir al inicio de Agro-Vida Cazones">
+          <img src="logo.jpeg" alt="Logo Agro-Vida Cazones" class="w-11 h-11 rounded-full object-cover border-2 border-amberHoney-light shadow-sm transition-transform duration-300 group-hover:scale-105" />
+          <div class="leading-tight">
+            <span class="font-serif font-bold text-lg sm:text-xl text-sage-dark block">
+              Agro-Vida <span class="text-amberHoney">Cazones</span>
+            </span>
+            <span class="text-xs font-medium text-sage-muted tracking-wide">Miel de origen natural</span>
+          </div>
+        </a>
+
+        <!-- Navegación Desktop -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-sage-dark" aria-label="Navegación principal">
+          <a href="#inicio" class="hover:text-amberHoney transition-colors duration-300">Inicio</a>
+          <a href="#historia" class="hover:text-amberHoney transition-colors duration-300">Nuestra Historia</a>
+          <a href="#beneficios" class="hover:text-amberHoney transition-colors duration-300">Beneficios</a>
+          <a href="#variedades" class="hover:text-amberHoney transition-colors duration-300">Variedades</a>
+          <a href="#entregas" class="hover:text-amberHoney transition-colors duration-300">Entregas</a>
+          <a href="#contacto" class="hover:text-amberHoney transition-colors duration-300">Contacto</a>
+        </nav>
+
+        <!-- Acciones -->
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            onclick="toggleChat(true, 'header_abrir_chat')"
+            class="hidden sm:inline-flex items-center gap-2 honey-gradient text-white font-semibold text-sm px-5 py-2.5 rounded-full shadow-md transition-all duration-300 hover:scale-105"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+            </svg>
+            Abrir Chat
+          </button>
+
+          <!-- Botón Menú Móvil -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl border border-cream-border bg-cream-card text-sage-dark hover:border-amberHoney transition-colors"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+          >
+            <svg id="icon-menu" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Móvil Desplegable -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cream-card border-b border-cream-border px-4 pb-5 pt-2 shadow-lg">
+      <nav class="flex flex-col space-y-2 text-sm font-medium text-sage-dark" aria-label="Navegación móvil">
+        <a href="#inicio" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-amberHoney-soft hover:text-amberHoney-dark transition-colors">Inicio</a>
+        <a href="#historia" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-amberHoney-soft hover:text-amberHoney-dark transition-colors">Nuestra Historia</a>
+        <a href="#beneficios" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-amberHoney-soft hover:text-amberHoney-dark transition-colors">Beneficios</a>
+        <a href="#variedades" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-amberHoney-soft hover:text-amberHoney-dark transition-colors">Variedades</a>
+        <a href="#entregas" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-amberHoney-soft hover:text-amberHoney-dark transition-colors">Entregas</a>
+        <a href="#contacto" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-amberHoney-soft hover:text-amberHoney-dark transition-colors">Contacto</a>
+        <button
+          type="button"
+          onclick="toggleChat(true, 'mobile_menu_abrir_chat'); closeMobileMenu();"
+          class="mt-2 w-full inline-flex items-center justify-center gap-2 honey-gradient text-white font-semibold py-3 rounded-full shadow-sm"
+        >
+          Abrir Chat
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         2. HERO
+         ===================================================== -->
+    <section id="inicio" class="relative min-h-[90vh] pt-24 flex items-center overflow-hidden">
+      <!-- Imagen de fondo (reemplazar por foto real del apiario o cosecha en Cazones) -->
+      <img
+        src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=1920&q=80"
+        alt="Panal dorado con miel cruda natural de Agro-Vida Cazones"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div class="hero-overlay absolute inset-0"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 w-full">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Contenido principal -->
+          <div class="lg:col-span-7 text-white">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 text-sm font-medium mb-6">
+              <svg class="w-4 h-4 text-amberHoney-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Producido en Veracruz
+            </div>
+
+            <h1 class="font-serif font-bold text-4xl sm:text-5xl lg:text-6xl leading-[1.12] tracking-tight mb-6">
+              Miel de <span class="italic font-normal text-amberHoney-light">origen natural</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-cream/95 leading-relaxed max-w-2xl mb-8 font-light">
+              La pureza de la naturaleza en cada gota. Miel 100% natural, sin químicos ni aditivos, cuidadosamente cosechada para conservar su esencia, sabor y propiedades.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 mb-10">
+              <a
+                href="#variedades"
+                class="inline-flex items-center justify-center gap-2 honey-gradient text-white font-semibold px-7 py-3.5 rounded-full shadow-lg transition-all duration-300 hover:scale-105"
+              >
+                Conoce nuestras variedades
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-6-6m6 6l6-6" />
+                </svg>
+              </a>
+              <button
+                type="button"
+                onclick="openChatWithMessage(WA_MESSAGES.general, 'hero_cotizar_chat')"
+                class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/40 text-white font-semibold px-7 py-3.5 rounded-full transition-all duration-300 hover:scale-105"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+                </svg>
+                Cotizar por chat
+              </button>
+            </div>
+
+            <!-- 3 Badges de confianza -->
+            <div class="flex flex-wrap gap-3">
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sage-dark/65 border border-white/20 text-xs sm:text-sm font-medium">
+                <svg class="w-4 h-4 text-amberHoney-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4" />
+                </svg>
+                100% Natural
+              </span>
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sage-dark/65 border border-white/20 text-xs sm:text-sm font-medium">
+                <svg class="w-4 h-4 text-amberHoney-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+                Cosecha responsable
+              </span>
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sage-dark/65 border border-white/20 text-xs sm:text-sm font-medium">
+                <svg class="w-4 h-4 text-amberHoney-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+                </svg>
+                Tres variedades
+              </span>
+            </div>
+          </div>
+
+          <!-- Tarjeta decorativa derecha (Desktop) -->
+          <div class="hidden lg:block lg:col-span-5">
+            <div class="bg-cream-card/95 backdrop-blur-md border border-cream-border rounded-3xl p-6 shadow-2xl max-w-sm ml-auto text-sage-dark">
+              <div class="relative rounded-2xl overflow-hidden mb-5 aspect-[4/3]">
+                <!-- Reemplazar por foto real del frasco hexagonal de 345 g -->
+                <img
+                  src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=800&q=80"
+                  alt="Frasco hexagonal de vidrio con 345 g de miel cruda"
+                  class="w-full h-full object-cover"
+                />
+                <span class="absolute top-3 left-3 bg-sage-dark/90 text-white text-xs font-semibold px-3 py-1 rounded-full">
+                  Frasco hexagonal · 345 g
+                </span>
+              </div>
+              <h2 class="font-serif font-bold text-xl text-sage-dark mb-3">
+                Cruda, pura y sin filtrar
+              </h2>
+              <div class="space-y-3 text-sm text-sage-dark/85">
+                <div class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-amberHoney shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span><strong>Puntos de entrega:</strong> Ecatepec, Cuajimalpa y Cazones</span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-sage shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 9h4l4 4v4c0 .6-.4 1-1 1h-2" />
+                    <circle cx="7" cy="18" r="2" />
+                    <circle cx="17" cy="18" r="2" />
+                  </svg>
+                  <span>Envíos a todo México con costo según código postal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         3. NUESTRA HISTORIA
+         ===================================================== -->
+    <section id="historia" class="py-20 lg:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center mb-14">
+          <!-- Imagen + Tarjeta flotante -->
+          <div class="lg:col-span-6 relative">
+            <div class="rounded-3xl overflow-hidden border border-cream-border soft-shadow">
+              <!-- Reemplazar por foto real de apicultura familiar en Cazones de Herrera -->
+              <img
+                src="https://images.unsplash.com/photo-1568526381923-caf3fd520382?auto=format&fit=crop&w=1000&q=80"
+                alt="Apicultor cuidando colmenas en producción familiar"
+                class="w-full h-[380px] sm:h-[440px] object-cover"
+              />
+            </div>
+            <div class="absolute -bottom-5 right-4 sm:right-6 bg-cream-card border border-cream-border rounded-2xl px-5 py-4 shadow-xl flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-sage-light text-sage-dark flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-sage-muted font-semibold">Origen</p>
+                <p class="font-serif font-bold text-sage-dark">Cazones de Herrera</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Texto de historia -->
+          <div class="lg:col-span-6 lg:pl-4">
+            <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-amberHoney mb-3">
+              Nuestra Historia
+            </span>
+            <h2 class="font-serif font-bold text-3xl sm:text-4xl text-sage-dark leading-tight mb-5">
+              Tradición de rancho y respeto por cada colmena
+            </h2>
+            <p class="text-sage-dark/80 leading-relaxed mb-4">
+              En <strong>Agro-Vida Cazones</strong> somos un rancho de producción familiar en Cazones de Herrera, Veracruz. Trabajamos con apicultura responsable, dejando que la naturaleza siga su propio ritmo para ofrecerte <strong>miel pura, de origen natural y sin procesos industriales</strong>.
+            </p>
+            <p class="text-sage-dark/80 leading-relaxed mb-6">
+              Envasamos nuestra miel <strong>cruda, sin sobrecalentar y sin filtración excesiva</strong>, conservando intactos el polen, las enzimas, el aroma floral y el auténtico carácter de la costa y el campo veracruzano.
+            </p>
+
+            <!-- Nota de cristalización -->
+            <div class="bg-amberHoney-soft border border-amberHoney-light/50 rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-full bg-amberHoney/15 text-amberHoney-dark flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+                </svg>
+              </div>
+              <p class="text-sm text-sage-dark leading-relaxed">
+                <strong>Al ser miel cruda, puede cristalizar de forma natural:</strong> ¡señal de su pureza! Si la prefieres líquida, basta colocar el frasco unos minutos a baño María tibio.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Pilares -->
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-7 soft-shadow transition-transform duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-2xl bg-amberHoney-soft text-amberHoney-dark flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5Z" />
+              </svg>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-sage-dark mb-2">Producción Familiar</h3>
+            <p class="text-sm text-sage-dark/75 leading-relaxed">
+              Cuidamos cada apiario en nuestro rancho con dedicación artesanal y orgullo veracruzano, del campo directo a tu mesa.
+            </p>
+          </div>
+
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-7 soft-shadow transition-transform duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-sage-dark mb-2">Apicultura Sustentable</h3>
+            <p class="text-sm text-sage-dark/75 leading-relaxed">
+              Respetamos el ciclo de las abejas y los ecosistemas de azahar, campo y mangle en el norte de Veracruz.
+            </p>
+          </div>
+
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-7 soft-shadow transition-transform duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-2xl bg-amberHoney-soft text-amberHoney-dark flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+              </svg>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-sage-dark mb-2">100% Pura y Cruda</h3>
+            <p class="text-sm text-sage-dark/75 leading-relaxed">
+              Sin azúcares añadidos, sin jarabes ni conservadores. Solo miel de origen natural tal como la producen las abejas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         4. BENEFICIOS DE LA MIEL CRUDA
+         ===================================================== -->
+    <section id="beneficios" class="py-20 bg-sage-light/60 border-y border-cream-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-amberHoney mb-2">
+            Lo mejor de lo natural
+          </span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl text-sage-dark mb-3">
+            Beneficios de la miel cruda
+          </h2>
+          <p class="text-sage-dark/75">
+            Cuando la miel no se altera ni se sobrecalienta, mantiene viva toda la riqueza de su flora de origen.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="bg-cream-card border border-cream-border rounded-3xl p-6 soft-shadow">
+            <div class="w-11 h-11 rounded-2xl bg-amberHoney-soft text-amberHoney-dark flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+            </div>
+            <h3 class="font-serif font-bold text-lg text-sage-dark mb-2">Sabor natural del campo</h3>
+            <p class="text-sm text-sage-dark/75 leading-relaxed">
+              Notas aromáticas auténticas que cambian con cada floración veracruzana: cítrica, equilibrada o herbal.
+            </p>
+          </article>
+
+          <article class="bg-cream-card border border-cream-border rounded-3xl p-6 soft-shadow">
+            <div class="w-11 h-11 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="font-serif font-bold text-lg text-sage-dark mb-2">Sin azúcares añadidos</h3>
+            <p class="text-sm text-sage-dark/75 leading-relaxed">
+              Una alternativa natural para endulzar tu café, té, fruta o pan sin aditivos ni mezclas artificiales.
+            </p>
+          </article>
+
+          <article class="bg-cream-card border border-cream-border rounded-3xl p-6 soft-shadow">
+            <div class="w-11 h-11 rounded-2xl bg-amberHoney-soft text-amberHoney-dark flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z" />
+              </svg>
+            </div>
+            <h3 class="font-serif font-bold text-lg text-sage-dark mb-2">Sin filtrar ni sobrecalentar</h3>
+            <p class="text-sm text-sage-dark/75 leading-relaxed">
+              Cosechada en frío para preservar sus nutrientes, enzimas naturales y propiedades originales.
+            </p>
+          </article>
+
+          <article class="bg-cream-card border border-cream-border rounded-3xl p-6 soft-shadow">
+            <div class="w-11 h-11 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h3 class="font-serif font-bold text-lg text-sage-dark mb-2">Directo del productor</h3>
+            <p class="text-sm text-sage-dark/75 leading-relaxed">
+              Apoyas el comercio local mexicano y sabes exactamente de qué rancho proviene tu frasco.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         5. VARIEDADES
+         ===================================================== -->
+    <section id="variedades" class="py-20 lg:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-amberHoney mb-2">
+            Cosecha de temporada
+          </span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl text-sage-dark mb-3">
+            Nuestras 3 variedades
+          </h2>
+          <p class="text-sage-dark/75">
+            Todas en nuestra presentación única en <strong>frasco de vidrio hexagonal de 345 g</strong>, lista para tu mesa o para regalar.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 items-stretch">
+          <!-- Variedad 1: Naranjo -->
+          <article class="flex flex-col bg-cream-card border border-cream-border rounded-3xl overflow-hidden soft-shadow transition-all duration-300 hover:-translate-y-1">
+            <div class="relative aspect-[4/3] overflow-hidden">
+              <!-- Reemplazar por foto real de Miel de Naranjo (frasco hexagonal 345 g) -->
+              <img
+                src="https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?auto=format&fit=crop&w=800&q=80"
+                alt="Miel de Naranjo cruda en frasco de 345 g"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+              />
+              <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-sage-dark text-[11px] font-semibold px-3 py-1 rounded-full">
+                Miel de origen natural sin filtrar
+              </span>
+              <span class="absolute top-3 right-3 bg-sage-dark/90 text-white text-xs font-bold px-3 py-1 rounded-full">
+                345 g
+              </span>
+            </div>
+            <div class="flex flex-col flex-1 p-6 sm:p-7">
+              <h3 class="font-serif font-bold text-2xl text-sage-dark mb-2">Miel de Naranjo</h3>
+              <p class="text-sm text-sage-dark/75 leading-relaxed mb-5">
+                Aromática, cítrica y suave, de color ámbar claro. Perfecta para infusiones, yogur, hot cakes y paladares que prefieren notas delicadas de azahar.
+              </p>
+              <div class="mt-auto pt-4 border-t border-cream-border/80 space-y-3">
+                <p class="text-xs font-semibold text-sage">Presentación: Frasco de 345 g</p>
+                <button
+                  type="button"
+                  onclick="openChatWithMessage(WA_MESSAGES.naranjo, 'variedad_naranjo_chat')"
+                  class="w-full honey-gradient text-white font-semibold text-sm py-3 rounded-full shadow-md transition-all duration-300 hover:scale-[1.02]"
+                >
+                  Preguntar por esta miel
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Variedad 2: Multiflor (DESTACADA) -->
+          <article class="relative flex flex-col bg-cream-card border-2 border-amberHoney-light rounded-3xl overflow-hidden shadow-xl transition-all duration-300 hover:-translate-y-1 md:-mt-3 md:mb-3">
+            <div class="relative aspect-[4/3] overflow-hidden">
+              <!-- Reemplazar por foto real de Miel Multiflor (frasco hexagonal 345 g) -->
+              <img
+                src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=800&q=80"
+                alt="Miel Multiflor del campo veracruzano en frasco de 345 g"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+              />
+              <span class="absolute top-3 left-3 honey-gradient text-white text-xs font-bold px-3.5 py-1 rounded-full shadow-md inline-flex items-center gap-1">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+                Favorita
+              </span>
+              <span class="absolute top-3 right-3 bg-sage-dark/90 text-white text-xs font-bold px-3 py-1 rounded-full">
+                345 g
+              </span>
+              <span class="absolute bottom-3 left-3 bg-white/90 backdrop-blur-sm text-sage-dark text-[11px] font-semibold px-3 py-1 rounded-full">
+                Miel de origen natural sin filtrar
+              </span>
+            </div>
+            <div class="flex flex-col flex-1 p-6 sm:p-7">
+              <h3 class="font-serif font-bold text-2xl text-sage-dark mb-2">Miel Multiflor</h3>
+              <p class="text-sm text-sage-dark/75 leading-relaxed mb-5">
+                Equilibrada y sedosa, cosechada de la diversidad floral del campo veracruzano. La favorita de las familias para acompañar el día a día.
+              </p>
+              <div class="mt-auto pt-4 border-t border-cream-border/80 space-y-3">
+                <p class="text-xs font-semibold text-sage">Presentación: Frasco de 345 g</p>
+                <button
+                  type="button"
+                  onclick="openChatWithMessage(WA_MESSAGES.multiflor, 'variedad_multiflor_chat')"
+                  class="w-full honey-gradient text-white font-semibold text-sm py-3 rounded-full shadow-md transition-all duration-300 hover:scale-[1.02]"
+                >
+                  Preguntar por esta miel
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Variedad 3: Mangle -->
+          <article class="flex flex-col bg-cream-card border border-cream-border rounded-3xl overflow-hidden soft-shadow transition-all duration-300 hover:-translate-y-1">
+            <div class="relative aspect-[4/3] overflow-hidden">
+              <!-- Reemplazar por foto real de Miel de Mangle (frasco hexagonal 345 g) -->
+              <img
+                src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=800&q=80"
+                alt="Miel de Mangle oscura e intensa en frasco de 345 g"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+              />
+              <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-sage-dark text-[11px] font-semibold px-3 py-1 rounded-full">
+                Miel de origen natural sin filtrar
+              </span>
+              <span class="absolute top-3 right-3 bg-sage-dark/90 text-white text-xs font-bold px-3 py-1 rounded-full">
+                345 g
+              </span>
+            </div>
+            <div class="flex flex-col flex-1 p-6 sm:p-7">
+              <h3 class="font-serif font-bold text-2xl text-sage-dark mb-2">Miel de Mangle</h3>
+              <p class="text-sm text-sage-dark/75 leading-relaxed mb-5">
+                Oscura, intensa y con notas herbales propias de la costa de Veracruz. Ideal para quienes disfrutan sabores profundos y carácter auténtico.
+              </p>
+              <div class="mt-auto pt-4 border-t border-cream-border/80 space-y-3">
+                <p class="text-xs font-semibold text-sage">Presentación: Frasco de 345 g</p>
+                <button
+                  type="button"
+                  onclick="openChatWithMessage(WA_MESSAGES.mangle, 'variedad_mangle_chat')"
+                  class="w-full honey-gradient text-white font-semibold text-sm py-3 rounded-full shadow-md transition-all duration-300 hover:scale-[1.02]"
+                >
+                  Preguntar por esta miel
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         6. ENTREGAS Y ENVÍOS
+         ===================================================== -->
+    <section id="entregas" class="py-20 bg-sage-light/55 border-y border-cream-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-amberHoney mb-2">
+            Logística clara
+          </span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl text-sage-dark">
+            Entregas y envíos
+          </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+          <!-- Tarjeta 1 (clara): Puntos de entrega -->
+          <div class="flex flex-col bg-cream-card border border-cream-border rounded-3xl p-8 soft-shadow">
+            <div class="w-12 h-12 rounded-2xl bg-amberHoney-soft text-amberHoney-dark flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <h3 class="font-serif font-bold text-2xl text-sage-dark mb-3">
+              Puntos de entrega físicos
+            </h3>
+            <p class="text-sm text-sage-dark/75 mb-6">
+              Coordinamos tu entrega personal directamente por WhatsApp en cualquiera de nuestras 3 ubicaciones:
+            </p>
+            <ul class="space-y-3.5 mb-8 text-sm text-sage-dark">
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-amberHoney shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span><strong>Jardines de Morelos</strong>, Ecatepec, Estado de México</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-amberHoney shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span><strong>Av. José María Castorena</strong>, Cuajimalpa, Ciudad de México</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-amberHoney shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span><strong>Cazones de Herrera</strong>, Veracruz</span>
+              </li>
+            </ul>
+            <button
+              type="button"
+              onclick="openChatWithMessage(WA_MESSAGES.ecatepec, 'entregas_coordinar_chat')"
+              class="mt-auto w-full sm:w-auto self-start inline-flex items-center justify-center gap-2 field-gradient text-white font-semibold text-sm px-7 py-3.5 rounded-full shadow-md transition-all duration-300 hover:scale-105"
+            >
+              Coordinar entrega
+            </button>
+          </div>
+
+          <!-- Tarjeta 2 (sage-dark): Envíos nacionales -->
+          <div class="flex flex-col bg-sage-dark text-white rounded-3xl p-8 shadow-xl">
+            <div class="w-12 h-12 rounded-2xl bg-white/15 text-amberHoney-light flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 9h4l4 4v4c0 .6-.4 1-1 1h-2" />
+                <circle cx="7" cy="18" r="2" />
+                <circle cx="17" cy="18" r="2" />
+              </svg>
+            </div>
+            <h3 class="font-serif font-bold text-2xl mb-3">
+              Envíos a toda la República Mexicana
+            </h3>
+            <p class="text-sm text-cream/85 leading-relaxed mb-5">
+              Empacamos cada frasco de vidrio hexagonal de 345 g con protección especial para que llegue intacto hasta la puerta de tu casa.
+            </p>
+            <div class="bg-white/10 border border-white/20 rounded-2xl p-4 mb-8 text-sm text-cream">
+              <strong>Importante:</strong> el costo de envío se cotiza según tu código postal directamente por WhatsApp.
+            </div>
+            <button
+              type="button"
+              onclick="openChatWithMessage(WA_MESSAGES.envio, 'entregas_envio_nacional_chat')"
+              class="mt-auto w-full sm:w-auto self-start inline-flex items-center justify-center gap-2 honey-gradient text-white font-semibold text-sm px-7 py-3.5 rounded-full shadow-lg transition-all duration-300 hover:scale-105"
+            >
+              Cotizar envío en el chat
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         7. CONTACTO
+         ===================================================== -->
+    <section id="contacto" class="py-20 lg:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.18em] text-amberHoney mb-2">
+            Atención directa
+          </span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl text-sage-dark mb-3">
+            Contáctanos
+          </h2>
+          <p class="text-sage-dark/75">
+            Resolvemos tus dudas, confirmamos precios y coordinamos tu pedido de forma rápida y cercana.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Bloque 1: WhatsApp y Redes -->
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-7 soft-shadow flex flex-col">
+            <h3 class="font-serif font-bold text-xl text-sage-dark mb-3">Atención por WhatsApp</h3>
+            <p class="text-sm text-sage-dark/75 mb-5">
+              Escríbenos directamente a nuestro WhatsApp Business para cotizar o apartar tus frascos.
+            </p>
+            <a
+              href="https://wa.me/525668453250?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20miel%20de%20origen%20natural%20de%20Agro-Vida%20Cazones."
+              target="_blank"
+              rel="noopener noreferrer"
+              onclick="trackClarityEvent('whatsapp_click', 'contacto_principal'); showToast('Abriendo WhatsApp...')"
+              class="w-full inline-flex items-center justify-center gap-2 honey-gradient text-white font-semibold text-sm py-3.5 rounded-full shadow-md transition-all duration-300 hover:scale-[1.02] mb-6"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+              </svg>
+              Chatear por WhatsApp
+            </a>
+            <div class="mt-auto pt-4 border-t border-cream-border/80 flex items-center gap-3">
+              <span class="text-xs font-semibold text-sage-muted">Síguenos:</span>
+              <a
+                href="https://www.facebook.com/nereruo"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook de Agro-Vida Cazones"
+                class="w-10 h-10 rounded-full bg-sage-light text-sage-dark hover:bg-amberHoney hover:text-white flex items-center justify-center transition-colors duration-300"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/gabriel.ctellez"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram de Agro-Vida Cazones"
+                class="w-10 h-10 rounded-full bg-sage-light text-sage-dark hover:bg-amberHoney hover:text-white flex items-center justify-center transition-colors duration-300"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Bloque 2: Puntos de entrega -->
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-7 soft-shadow">
+            <h3 class="font-serif font-bold text-xl text-sage-dark mb-4">Puntos de entrega</h3>
+            <ul class="space-y-4 text-sm text-sage-dark/85">
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-amberHoney shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Jardines de Morelos, Ecatepec, Estado de México</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-amberHoney shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Av. José María Castorena, Cuajimalpa, Ciudad de México</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-amberHoney shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Cazones de Herrera, Veracruz</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Bloque 3: Horario -->
+          <div class="bg-cream-card border border-cream-border rounded-3xl p-7 soft-shadow flex flex-col">
+            <h3 class="font-serif font-bold text-xl text-sage-dark mb-4">Horario de atención</h3>
+            <div class="space-y-2.5 text-sm text-sage-dark/85 mb-4">
+              <div class="flex items-center justify-between gap-2 pb-2 border-b border-cream-border/70">
+                <span class="font-medium">Lunes a Viernes</span>
+                <span class="font-semibold text-sage-dark">9:00 - 18:00</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-medium">Sábado</span>
+                <span class="font-semibold text-sage-dark">9:00 - 14:00</span>
+              </div>
+            </div>
+            <p class="text-xs text-sage-muted mb-6 flex items-center gap-2">
+              <svg class="w-4 h-4 text-sage" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              Respondemos en menos de 24 horas hábiles
+            </p>
+            <a
+              href="https://wa.me/525668453250?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20miel%20de%20origen%20natural%20de%20Agro-Vida%20Cazones."
+              target="_blank"
+              rel="noopener noreferrer"
+              onclick="trackClarityEvent('whatsapp_click', 'contacto_secundario'); showToast('Abriendo WhatsApp...')"
+              class="mt-auto w-full inline-flex items-center justify-center gap-2 border-2 border-sage text-sage-dark hover:bg-sage hover:text-white font-semibold text-sm py-3 rounded-full transition-colors duration-300"
+            >
+              Enviar mensaje por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       8. FOOTER
+       ===================================================== -->
+  <footer class="bg-sage-dark text-cream/90 pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/15">
+        <!-- Columna 1: Marca -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <img src="logo.jpeg" alt="Logo Agro-Vida Cazones" class="w-11 h-11 rounded-full object-cover border-2 border-amberHoney-light" />
+            <div>
+              <p class="font-serif font-bold text-lg text-white">Agro-Vida <span class="text-amberHoney-light">Cazones</span></p>
+              <p class="text-xs text-cream/70">Miel de origen natural</p>
+            </div>
+          </div>
+          <p class="text-sm text-cream/75 leading-relaxed mb-5">
+            Miel de origen natural, cruda y sin filtrar, producida con cariño y responsabilidad en rancho familiar.
+          </p>
+          <div class="flex items-center gap-3">
+            <a
+              href="https://www.facebook.com/nereruo"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook de Agro-Vida Cazones"
+              class="w-9 h-9 rounded-full bg-white/10 hover:bg-amberHoney text-white flex items-center justify-center transition-colors duration-300"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/gabriel.ctellez"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de Agro-Vida Cazones"
+              class="w-9 h-9 rounded-full bg-white/10 hover:bg-amberHoney text-white flex items-center justify-center transition-colors duration-300"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna 2: Ubicaciones -->
+        <div class="lg:col-span-2">
+          <h3 class="font-serif font-bold text-white text-base mb-4">Origen y puntos de entrega</h3>
+          <p class="text-sm text-cream/80 mb-2">
+            <strong class="text-amberHoney-light">Origen:</strong> Cazones de Herrera, Veracruz
+          </p>
+          <p class="text-sm text-cream/75 leading-relaxed">
+            <strong class="text-white">Puntos de entrega:</strong> Jardines de Morelos, Ecatepec, Edo. Méx. | Av. José María Castorena, Cuajimalpa, CDMX | Cazones de Herrera, Veracruz
+          </p>
+        </div>
+
+        <!-- Columna 3: Horario y CTA -->
+        <div>
+          <h3 class="font-serif font-bold text-white text-base mb-4">Atención y pedidos</h3>
+          <p class="text-sm text-cream/75 mb-4">
+            L-V: 9:00 - 18:00<br />
+            Sáb: 9:00 - 14:00
+          </p>
+          <a
+            href="https://wa.me/525668453250?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20miel%20de%20origen%20natural%20de%20Agro-Vida%20Cazones."
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="trackClarityEvent('whatsapp_click', 'footer_chatear_ahora'); showToast('Abriendo WhatsApp...')"
+            class="inline-flex items-center justify-center gap-2 honey-gradient text-white font-semibold text-sm px-6 py-2.5 rounded-full shadow-md transition-all duration-300 hover:scale-105"
+          >
+            Chatear ahora
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center sm:flex sm:items-center sm:justify-between text-xs text-cream/60">
+        <p>© 2026 Agro-Vida Cazones. Todos los derechos reservados.</p>
+        <p class="mt-2 sm:mt-0">Miel de origen natural · Cazones de Herrera, Veracruz</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       9. WIDGET DE CHAT FLOTANTE HÍBRIDO
+       ===================================================== -->
+  <div id="chat-widget" class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+    <!-- Ventana de chat (oculta por defecto) -->
+    <div
+      id="chat-window"
+      class="hidden mb-3 w-[calc(100vw-2.5rem)] max-w-sm bg-cream-card border border-cream-border rounded-3xl shadow-2xl overflow-hidden flex flex-col"
+      role="dialog"
+      aria-label="Chat de atención Agro-Vida Cazones"
+    >
+      <!-- Header field-gradient -->
+      <div class="field-gradient text-white px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="relative">
+            <img src="logo.jpeg" alt="Agro-Vida Cazones" class="w-10 h-10 rounded-full object-cover border-2 border-amberHoney-light" />
+            <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-green-400 border-2 border-sage-dark"></span>
+          </div>
+          <div>
+            <p class="font-serif font-bold text-sm leading-tight">Agro-Vida Cazones</p>
+            <p class="text-xs text-cream/80">En línea</p>
+          </div>
+        </div>
+        <button
+          type="button"
+          onclick="toggleChat(false, 'chat_header_cerrar')"
+          class="p-1.5 rounded-full hover:bg-white/15 transition-colors"
+          aria-label="Cerrar chat"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Área de mensajes -->
+      <div id="chat-messages" class="chat-scroll p-4 space-y-3 h-72 overflow-y-auto bg-cream text-sm">
+        <div class="bg-white border border-cream-border rounded-2xl rounded-tl-sm px-4 py-3 text-sage-dark shadow-sm max-w-[90%]">
+          ¡Hola! Bienvenido a <strong>Agro-Vida Cazones</strong>. ¿Qué variedad o punto de entrega te interesa?
+        </div>
+      </div>
+
+      <!-- Chips de respuesta rápida -->
+      <div class="px-3 pt-2.5 pb-2 bg-cream-card border-t border-cream-border flex flex-wrap gap-1.5">
+        <button type="button" onclick="sendQuickReply('Entrega en Ecatepec')" class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-sage-light text-sage-dark hover:bg-amberHoney-soft transition-colors">
+          Entrega en Ecatepec
+        </button>
+        <button type="button" onclick="sendQuickReply('Entrega en Cuajimalpa')" class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-sage-light text-sage-dark hover:bg-amberHoney-soft transition-colors">
+          Entrega en Cuajimalpa
+        </button>
+        <button type="button" onclick="sendQuickReply('Entrega en Cazones')" class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-sage-light text-sage-dark hover:bg-amberHoney-soft transition-colors">
+          Entrega en Cazones
+        </button>
+        <button type="button" onclick="sendQuickReply('Cotizar envío nacional')" class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-sage-light text-sage-dark hover:bg-amberHoney-soft transition-colors">
+          Cotizar envío nacional
+        </button>
+        <button type="button" onclick="sendQuickReply('Info de variedades (345 g)')" class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-sage-light text-sage-dark hover:bg-amberHoney-soft transition-colors">
+          Info de variedades (345 g)
+        </button>
+        <button type="button" onclick="sendQuickReply('Consultar precio')" class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-sage-light text-sage-dark hover:bg-amberHoney-soft transition-colors">
+          Consultar precio
+        </button>
+      </div>
+
+      <!-- Input -->
+      <form id="chat-form" class="p-3 bg-cream-card border-t border-cream-border flex items-center gap-2">
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="Escribe tu mensaje..."
+          class="flex-1 bg-cream border border-cream-border rounded-full px-4 py-2 text-sm text-sage-dark placeholder:text-sage-muted focus:outline-none focus:border-amberHoney"
+          aria-label="Escribe tu mensaje"
+        />
+        <button
+          type="submit"
+          class="w-10 h-10 rounded-full honey-gradient text-white flex items-center justify-center shrink-0 shadow-sm transition-transform hover:scale-105"
+          aria-label="Enviar mensaje"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m22 2-7 20-4-9-9-4Z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 2 11 13" />
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- Botón flotante -->
+    <button
+      id="chat-toggle-btn"
+      type="button"
+      onclick="toggleChat(undefined, 'floating_widget_toggle')"
+      class="inline-flex items-center gap-2.5 bg-sage-dark hover:bg-sage text-white font-semibold text-sm pl-4 pr-5 py-3.5 rounded-full shadow-2xl border border-white/15 transition-all duration-300 hover:scale-105"
+      aria-label="Abrir chat con Agro-Vida Cazones"
+    >
+      <span class="w-2.5 h-2.5 rounded-full bg-green-400 pulse-dot"></span>
+      <span>¿Dudas? Chatea con nosotros</span>
+    </button>
+  </div>
+
+  <!-- Toast de confirmación -->
+  <div
+    id="wa-toast"
+    class="fixed top-24 left-1/2 -translate-x-1/2 z-[60] hidden items-center gap-2 bg-sage-dark text-white text-sm font-medium px-5 py-3 rounded-full shadow-xl border border-white/15"
+    role="status"
+    aria-live="polite"
+  >
+    <span class="w-2 h-2 rounded-full bg-green-400"></span>
+    <span id="wa-toast-text">Abriendo WhatsApp...</span>
+  </div>
+
+  <!-- =====================================================
+       JAVASCRIPT: CLARITY EVENTS, MENÚ, CHAT HÍBRIDO Y WHATSAPP
+       ===================================================== -->
+  <script>
+    const WA_PHONE = '525668453250';
+    const WA_MESSAGES = {
+      naranjo: 'Hola, me interesa la Miel de Naranjo (frasco 345 g). ¿Me pasan precio?',
+      multiflor: 'Hola, me interesa la Miel Multiflor (frasco 345 g). ¿Me pasan precio?',
+      mangle: 'Hola, me interesa la Miel de Mangle (frasco 345 g). ¿Me pasan precio?',
+      envio: 'Hola, quiero cotizar un envío nacional. Mi CP es: ',
+      ecatepec: 'Hola, quiero coordinar entrega en Jardines de Morelos, Ecatepec.',
+      cuajimalpa: 'Hola, quiero coordinar entrega en Av. José María Castorena, Cuajimalpa, CDMX.',
+      cazones: 'Hola, quiero coordinar entrega en Cazones de Herrera, Veracruz.',
+      general: 'Hola, quiero información sobre la miel de origen natural de Agro-Vida Cazones.',
+    };
+
+    // --- Helper de eventos personalizados para Microsoft Clarity ---
+    function trackClarityEvent(eventName, label) {
+      if (typeof window.clarity === 'function') {
+        if (label) {
+          window.clarity('set', 'last_interaction', label);
+        }
+        window.clarity('event', eventName);
+      }
+    }
+
+    // Estado del chat híbrido
+    let userMessageCount = 0;
+    let lastUserMessage = WA_MESSAGES.general;
+
+    // --- Menú móvil ---
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconMenu = document.getElementById('icon-menu');
+    const iconClose = document.getElementById('icon-close');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      iconMenu.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      iconMenu.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // --- Toast visual ---
+    function showToast(text = 'Abriendo WhatsApp...') {
+      const toast = document.getElementById('wa-toast');
+      document.getElementById('wa-toast-text').textContent = text;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2600);
+    }
+
+    function openWhatsApp(message, source = 'chat_hibrido_cta') {
+      trackClarityEvent('whatsapp_click', source);
+      const url = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(message)}`;
+      showToast('Abriendo WhatsApp...');
+      setTimeout(() => {
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }, 250);
+    }
+
+    // --- Control de ventana de chat ---
+    const chatWindow = document.getElementById('chat-window');
+    const chatMessages = document.getElementById('chat-messages');
+    const chatInput = document.getElementById('chat-input');
+    const chatForm = document.getElementById('chat-form');
+
+    function toggleChat(forceOpen, source = 'chat_toggle') {
+      const shouldOpen = typeof forceOpen === 'boolean' ? forceOpen : chatWindow.classList.contains('hidden');
+      chatWindow.classList.toggle('hidden', !shouldOpen);
+      trackClarityEvent(shouldOpen ? 'chat_open' : 'chat_close', source);
+      if (shouldOpen) {
+        setTimeout(() => chatInput.focus(), 100);
+      }
+    }
+
+    function openChatWithMessage(text, source = 'cta_prellenado') {
+      toggleChat(true, source);
+      trackClarityEvent('chat_prefill', source);
+      chatInput.value = text;
+      chatInput.focus();
+    }
+
+    function appendMessage(text, sender = 'bot') {
+      const div = document.createElement('div');
+      if (sender === 'user') {
+        div.className = 'ml-auto bg-sage-dark text-white rounded-2xl rounded-tr-sm px-4 py-2.5 shadow-sm max-w-[88%]';
+        div.textContent = text;
+      } else {
+        div.className = 'bg-white border border-cream-border rounded-2xl rounded-tl-sm px-4 py-3 text-sage-dark shadow-sm max-w-[92%]';
+        div.innerHTML = text;
+      }
+      chatMessages.appendChild(div);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function appendWhatsAppButton() {
+      const existing = document.getElementById('hybrid-wa-cta');
+      if (existing) existing.remove();
+
+      const wrapper = document.createElement('div');
+      wrapper.id = 'hybrid-wa-cta';
+      wrapper.className = 'pt-1';
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'w-full honey-gradient text-white font-semibold text-sm py-3 px-4 rounded-2xl shadow-md transition-transform duration-300 hover:scale-[1.02]';
+      btn.textContent = 'Continuar en WhatsApp →';
+      btn.addEventListener('click', () => openWhatsApp(lastUserMessage, 'chat_hibrido_continuar_wa'));
+
+      wrapper.appendChild(btn);
+      chatMessages.appendChild(wrapper);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    // --- Motor de respuestas del bot ---
+    function getBotReply(rawText) {
+      const text = rawText.toLowerCase();
+
+      if (text.includes('ecatepec') || text.includes('jardines de morelos')) {
+        return '¡Perfecto! Coordinamos entregas personales en <strong>Jardines de Morelos, Ecatepec</strong>. Indícanos qué variedad (Naranjo, Multiflor o Mangle) y cuántos frascos de 345 g buscas.';
+      }
+      if (text.includes('cuajimalpa') || text.includes('castorena')) {
+        return '¡Con gusto! Tenemos punto de entrega en <strong>Av. José María Castorena, Cuajimalpa, CDMX</strong>. Dinos qué variedad prefieres para agendar día y horario.';
+      }
+      if (text.includes('cazones') || text.includes('veracruz')) {
+        return '¡Excelente! En <strong>Cazones de Herrera, Veracruz</strong> entregamos directo de rancho. ¿Cuál variedad de 345 g te gustaría apartar?';
+      }
+      if (text.includes('envío') || text.includes('envio') || text.includes('nacional') || text.includes('cp') || text.includes('código postal') || text.includes('codigo postal')) {
+        return 'Hacemos envíos a <strong>toda la República Mexicana</strong>. Por favor compártenos tu <strong>código postal</strong> y cuántos frascos deseas para cotizar el costo exacto.';
+      }
+      if (text.includes('precio') || text.includes('cuánto cuesta') || text.includes('cuanto cuesta') || text.includes('costo')) {
+        return 'El precio se confirma directamente según la variedad y cantidad. ¿Te interesa <strong>Naranjo</strong>, <strong>Multiflor</strong> o <strong>Mangle</strong> (frasco hexagonal de 345 g)?';
+      }
+      if (text.includes('variedad') || text.includes('naranjo') || text.includes('multiflor') || text.includes('mangle') || text.includes('345')) {
+        return 'Tenemos 3 mieles crudas y sin filtrar en <strong>frasco hexagonal de 345 g</strong>:<br>• <strong>Naranjo:</strong> aromática, cítrica y suave.<br>• <strong>Multiflor:</strong> equilibrada y sedosa (favorita).<br>• <strong>Mangle:</strong> oscura, intensa y herbal.';
+      }
+      if (text.includes('hola') || text.includes('buenas')) {
+        return '¡Hola! Con gusto te atendemos. Puedes preguntarme por nuestras <strong>3 variedades (345 g)</strong>, <strong>precios</strong>, <strong>puntos de entrega</strong> o <strong>envío nacional</strong>.';
+      }
+      return 'Gracias por escribirnos. Para darte atención personalizada, confirmar precio y coordinar tu entrega o envío, puedes continuar directamente en nuestro WhatsApp.';
+    }
+
+    function handleUserMessage(message, source = 'chat_input') {
+      const clean = message.trim();
+      if (!clean) return;
+
+      lastUserMessage = clean;
+      userMessageCount += 1;
+
+      trackClarityEvent('chat_message_sent', source);
+      appendMessage(clean, 'user');
+      chatInput.value = '';
+
+      setTimeout(() => {
+        appendMessage(getBotReply(clean), 'bot');
+        // Comportamiento híbrido: mostrar botón destacado tras 2 mensajes del usuario
+        if (userMessageCount >= 2) {
+          appendWhatsAppButton();
+        }
+      }, 350);
+    }
+
+    function sendQuickReply(text) {
+      trackClarityEvent('chat_quick_reply', text);
+      handleUserMessage(text, 'chat_chip');
+    }
+
+    chatForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      handleUserMessage(chatInput.value, 'chat_input');
+    });
+  </script>
+</body>
+</html>
